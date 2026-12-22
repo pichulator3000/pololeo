@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Nuestro pololeo</title><style>
+:root{--rose:#ff6b8b;--cream:#fff4ec}
+*{box-sizing:border-box;margin:0}html,body{height:100%;height:100dvh;overflow:hidden;overscroll-behavior:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;background:#150b10;color:var(--cream);font-family:Georgia,serif}
+#hero{position:fixed;inset:0;padding-top:env(safe-area-inset-top)!important;display:grid;place-items:center;text-align:center;padding:2rem;background:radial-gradient(circle at 50% 35%,#5a1f36,#150b10 75%);transition:opacity 1s,transform 1s;z-index:5}
+#hero.out{opacity:0;transform:scale(1.15);pointer-events:none}
+.eyebrow{letter-spacing:.35em;text-transform:uppercase;font-size:.8rem;color:var(--rose);margin-bottom:1.5rem;animation:fi 1.5s both}
+h1{font-size:clamp(2.2rem,6.5vw,4.8rem);font-weight:400;font-style:italic;max-width:16ch;margin:auto;line-height:1.15;animation:fi 1.8s .4s both}
+@keyframes fi{from{opacity:0;transform:translateY(25px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+#go{margin-top:3rem;font:inherit;font-size:1.3rem;color:#fff;background:linear-gradient(135deg,#ff6b8b,#d6336c);border:0;border-radius:999px;padding:1rem 2.6rem;cursor:pointer;box-shadow:0 0 0 0 #ff6b8b99;animation:fi 1.5s 1.1s both,pulse 2s 2.6s infinite;transition:transform .2s}
+#go:hover{transform:scale(1.08)}#go:disabled{opacity:.6;cursor:wait;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 24px #ff6b8b00}100%{box-shadow:0 0 0 0 #ff6b8b00}}
+.fl{position:fixed;bottom:-40px;font-size:var(--s);opacity:.0;animation:up var(--t) linear forwards;pointer-events:none;z-index:6}
+@keyframes up{10%{opacity:.7}to{transform:translateY(-115vh) rotate(var(--r));opacity:0}}
+#show{position:fixed;inset:0;display:none;z-index:3;background:#000;overflow:hidden}
+.slide{position:absolute;inset:0;overflow:hidden}
+.slide .bg{position:absolute;inset:-8%;background-size:cover;background-position:center;filter:blur(30px) brightness(.55) saturate(1.3)}
+.slide .fg{position:absolute;inset:3vh 3vw 11vh;display:grid;place-items:center}
+.slide img{max-width:100%;max-height:100%;border-radius:14px;box-shadow:0 20px 70px #000c;border:6px solid #fff}
+.slide .dl{position:absolute;left:0;right:0;bottom:11.5vh;text-align:center;z-index:2;font-size:clamp(1rem,2.5vw,1.6rem);text-shadow:0 2px 12px #000;animation:fi .7s .2s both}
+#bar{position:absolute;left:6vw;right:6vw;bottom:4vh;height:46px;z-index:4;transition:opacity .6s}
+#bar .line{position:absolute;left:0;right:0;top:20px;height:3px;background:#ffffff40;border-radius:3px}
+#bar .fill{position:absolute;left:0;top:20px;height:3px;background:var(--rose);border-radius:3px;transition:width .5s}
+#bar .y{position:absolute;top:28px;transform:translateX(-50%);font-size:.95rem;opacity:.75}
+#bar .h{position:absolute;top:6px;transform:translateX(-50%);font-size:1.5rem;transition:left .5s;filter:drop-shadow(0 0 8px var(--rose))}
+.card{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:2rem;background:radial-gradient(circle,#5a1f36,#150b10 80%)}
+.card.dog{background:radial-gradient(circle,#5b3a1a,#120b05 80%)}
+.card p{font-size:clamp(2rem,7vw,5rem);font-style:italic;max-width:16ch;line-height:1.2}
+.card p span{display:inline-block;opacity:0;animation:w .8s forwards}
+@keyframes w{from{opacity:0;transform:translateY(40px) scale(.8) rotate(-4deg);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
+#end{position:absolute;inset:0;display:none;place-items:center;text-align:center;z-index:7;background:radial-gradient(circle,#5a1f36,#150b10 80%)}
+#end .big{font-size:7rem;animation:beat 1s infinite}@keyframes beat{30%{transform:scale(1.25)}60%{transform:scale(1)}}
+#end button{margin-top:1.5rem;font:inherit;font-size:1.1rem;color:#fff;background:#ffffff22;border:1px solid #fff6;border-radius:999px;padding:.7rem 2rem;cursor:pointer}
+#hud{position:absolute;top:2vh;right:3vw;z-index:8;display:flex;gap:.5rem}
+#hud button{background:#0008;color:#fff;border:1px solid #fff4;border-radius:50%;width:42px;height:42px;font-size:1.1rem;cursor:pointer}
+#prog{position:absolute;top:0;left:0;height:4px;background:var(--rose);z-index:8;transition:width .4s}
+/* entradas */
+.a0{animation:a0 var(--d) ease-out both}.a1{animation:a1 var(--d) ease-out both}.a2{animation:a2 var(--d) ease-out both}.a3{animation:a3 var(--d) ease-out both}.a4{animation:a4 var(--d) ease-out both}.a5{animation:a5 var(--d) ease-out both}
+@keyframes a0{0%{opacity:0;transform:scale(.6) rotate(-8deg)}15%{opacity:1}100%{transform:scale(1.07) rotate(0)}}
+@keyframes a1{0%{opacity:0;transform:translateX(-80vw) rotate(-10deg)}18%{opacity:1;transform:translateX(0)}100%{transform:scale(1.07)}}
+@keyframes a2{0%{opacity:0;transform:translateX(80vw) rotate(10deg)}18%{opacity:1;transform:translateX(0)}100%{transform:scale(1.07)}}
+@keyframes a3{0%{opacity:0;transform:translateY(90vh) rotate(6deg)}18%{opacity:1;transform:none}100%{transform:scale(1.07)}}
+@keyframes a4{0%{opacity:0;transform:perspective(900px) rotateY(90deg) scale(.8)}20%{opacity:1;transform:none}100%{transform:scale(1.07)}}
+@keyframes a5{0%{opacity:0;transform:scale(1.6);filter:blur(14px)}18%{opacity:1;filter:none}100%{transform:scale(1.02) rotate(-1deg)}}
+.out{animation:so .35s ease-in forwards}@keyframes so{to{opacity:0;transform:scale(1.08)}}
+@media(max-width:700px){#bar .y{font-size:.7rem}.slide .fg{inset:7vh 4vw 15vh}.slide img{border-width:4px}#bar{bottom:calc(3vh + env(safe-area-inset-bottom));left:8vw;right:8vw}#hud{top:calc(1vh + env(safe-area-inset-top))}#go{font-size:1.15rem;padding:.9rem 2.2rem}}
+</style></head><body>
+<div id="hero"><div><p class="eyebrow">nuestra historia</p><h1>Algo de lo que ha sido nuestro pololeo...</h1><button id="go" disabled>Cargando fotos…</button></div></div>
+<div id="show"><div id="prog"></div><div id="hud"><button id="pp" title="Pausa (espacio)">❚❚</button><button id="nx" title="Siguiente (→)">›</button></div>
+<div id="stage"></div>
+<div id="bar"><div class="line"></div><div class="fill"></div><span class="h">❤</span></div>
+<div id="end"><div><div class="big">♥</div><h1 style="font-size:clamp(1.8rem,5vw,3rem)">Te quiero mucho papu</h1><button id="re">Ver de nuevo</button></div></div></div>
+<script>
+const SEQ=[{"t": "photos", "p": [{"s": "fotos/00.jpg", "d": "2022-05-29"}, {"s": "fotos/03.jpg", "d": "2022-08-15"}, {"s": "fotos/04.jpg", "d": "2022-08-28"}, {"s": "fotos/05.jpg", "d": "2022-08-28"}, {"s": "fotos/06.jpg", "d": "2022-08-28"}, {"s": "fotos/07.jpg", "d": "2022-09-03"}, {"s": "fotos/08.jpg", "d": "2022-09-03"}, {"s": "fotos/09.jpg", "d": "2022-11-30"}, {"s": "fotos/10.jpg", "d": "2023-01-05"}, {"s": "fotos/11.jpg", "d": "2023-01-05"}, {"s": "fotos/12.jpg", "d": "2023-01-21"}, {"s": "fotos/13.jpg", "d": "2023-01-22"}, {"s": "fotos/14.jpg", "d": "2023-01-22"}, {"s": "fotos/15.jpg", "d": "2023-01-30"}, {"s": "fotos/16.jpg", "d": "2023-02-01"}, {"s": "fotos/17.jpg", "d": "2023-02-03"}, {"s": "fotos/18.jpg", "d": "2023-02-19"}, {"s": "fotos/19.jpg", "d": "2023-03-04"}, {"s": "fotos/20.jpg", "d": "2023-05-15"}]}, {"t": "msg", "x": "Risas, llantos y Playa, mucha playa"}, {"t": "photos", "p": [{"s": "fotos/48.jpg", "d": null}, {"s": "fotos/63.jpg", "d": null}, {"s": "fotos/77.jpg", "d": null}, {"s": "fotos/84.jpg", "d": null}]}, {"t": "photos", "p": [{"s": "fotos/22.jpg", "d": "2024-07-22"}, {"s": "fotos/23.jpg", "d": "2024-07-23"}, {"s": "fotos/24.jpg", "d": "2024-07-24"}, {"s": "fotos/25.jpg", "d": "2024-12-29"}, {"s": "fotos/28.jpg", "d": "2025-01-31"}, {"s": "fotos/29.jpg", "d": "2025-02-02"}, {"s": "fotos/30.jpg", "d": "2025-07-19"}, {"s": "fotos/33.jpg", "d": "2026-02-21"}, {"s": "fotos/45.jpg", "d": "2026-11-27"}]}, {"t": "msg", "x": "Espero no se acabe"}, {"t": "photos", "p": [{"s": "fotos/50.jpg", "d": null}, {"s": "fotos/52.jpg", "d": null}, {"s": "fotos/54.jpg", "d": null}, {"s": "fotos/55.jpg", "d": null}, {"s": "fotos/59.jpg", "d": null}, {"s": "fotos/62.jpg", "d": null}, {"s": "fotos/73.jpg", "d": null}, {"s": "fotos/76.jpg", "d": null}, {"s": "fotos/79.jpg", "d": null}, {"s": "fotos/81.jpg", "d": null}, {"s": "fotos/82.jpg", "d": null}, {"s": "fotos/88.jpg", "d": null}, {"s": "fotos/90.jpg", "d": null}, {"s": "fotos/92.jpg", "d": null}]}, {"t": "msg", "x": "y que nunca se acaben las risas"}, {"t": "photos", "p": [{"s": "fotos/53.jpg", "d": null}, {"s": "fotos/67.jpg", "d": null}, {"s": "fotos/71.jpg", "d": null}, {"s": "fotos/89.jpg", "d": null}, {"s": "fotos/60.jpg", "d": null}, {"s": "fotos/70.jpg", "d": null}, {"s": "fotos/56.jpg", "d": null}]}, {"t": "msg", "x": "ni los perritos"}, {"t": "msg", "x": "Mucha Luli, Rocco y Fito José", "dog": 1}, {"t": "photos", "p": [{"s": "fotos/02.jpg", "d": "2022-06-20"}, {"s": "fotos/21.jpg", "d": "2024-02-12"}, {"s": "fotos/26.jpg", "d": "2025-01-12"}, {"s": "fotos/27.jpg", "d": "2025-01-19"}, {"s": "fotos/34.jpg", "d": "2026-04-11"}, {"s": "fotos/35.jpg", "d": "2026-04-11"}, {"s": "fotos/36.jpg", "d": "2026-04-12"}, {"s": "fotos/37.jpg", "d": "2026-04-12"}, {"s": "fotos/38.jpg", "d": "2026-04-24"}, {"s": "fotos/39.jpg", "d": "2026-05-04"}, {"s": "fotos/40.jpg", "d": "2026-05-14"}, {"s": "fotos/42.jpg", "d": "2026-09-06"}, {"s": "fotos/43.jpg", "d": "2026-09-18"}, {"s": "fotos/44.jpg", "d": "2026-10-01"}, {"s": "fotos/46.jpg", "d": "2026-11-27"}, {"s": "fotos/47.jpg", "d": null}, {"s": "fotos/49.jpg", "d": null}, {"s": "fotos/57.jpg", "d": null}, {"s": "fotos/58.jpg", "d": null}, {"s": "fotos/61.jpg", "d": null}, {"s": "fotos/64.jpg", "d": null}, {"s": "fotos/65.jpg", "d": null}, {"s": "fotos/66.jpg", "d": null}, {"s": "fotos/68.jpg", "d": null}, {"s": "fotos/69.jpg", "d": null}, {"s": "fotos/75.jpg", "d": null}, {"s": "fotos/78.jpg", "d": null}, {"s": "fotos/80.jpg", "d": null}, {"s": "fotos/83.jpg", "d": null}, {"s": "fotos/85.jpg", "d": null}, {"s": "fotos/86.jpg", "d": null}, {"s": "fotos/87.jpg", "d": null}, {"s": "fotos/91.jpg", "d": null}, {"s": "fotos/93.jpg", "d": null}, {"s": "fotos/94.jpg", "d": null}, {"s": "fotos/n0.jpg", "d": null}, {"s": "fotos/n1.jpg", "d": null}, {"s": "fotos/n2.jpg", "d": null}, {"s": "fotos/n3.jpg", "d": null}, {"s": "fotos/n4.jpg", "d": null}, {"s": "fotos/n5.jpg", "d": null}], "dog": 1, "fast": 1}];
+const $=s=>document.querySelector(s),hero=$('#hero'),show=$('#show'),stage=$('#stage'),bar=$('#bar');
+const Y0=2022,Y1=2027;let paused=false,token=0,skip=null;
+// aplanar
+const steps=[];SEQ.forEach(g=>{if(g.t=='msg')steps.push({k:'msg',x:g.x,dog:g.dog});else g.p.forEach(p=>steps.push({k:'ph',p,dog:g.dog,fast:g.fast}))});
+// barra de años
+for(let y=Y0;y<=2026;y++){const s=document.createElement('span');s.className='y';s.style.left=((y-Y0)/(Y1-Y0)*100)+'%';s.textContent=y;bar.appendChild(s)}
+// precarga
+let n=0;const all=[...new Set(steps.filter(s=>s.k=='ph').map(s=>s.p.s))];
+all.forEach(u=>{const i=new Image();i.onload=i.onerror=()=>{n++;$('#go').textContent=n<all.length?`Cargando fotos… ${Math.round(n/all.length*100)}%`:'Ver pololeo ♥';if(n>=all.length)$('#go').disabled=false};i.src=u});
+// corazones flotando
+function hearts(k,c){for(let i=0;i<k;i++){const e=document.createElement('div');e.className='fl';e.textContent=c||['♥','❤','💕','🤍'][i%4];e.style.cssText+=`left:${Math.random()*100}vw;--s:${14+Math.random()*30}px;--t:${4+Math.random()*5}s;--r:${(Math.random()-.5)*90}deg;animation-delay:${Math.random()*2}s`;document.body.appendChild(e);setTimeout(()=>e.remove(),11000)}}
+hearts(18);setInterval(()=>{if(!show.style.display||show.style.display=='none')hearts(3)},2500);
+let skipF=false,wake=null;
+const tick=ms=>new Promise(r=>{const t=setTimeout(r,ms);wake=()=>{clearTimeout(t);r()}});
+async function wait(ms){let left=ms;skipF=false;while(left>0&&!skipF){if(paused){await tick(200);continue}const st=Date.now();await tick(Math.min(left,100));left-=Date.now()-st}}
+function setMarker(date,i){// date:string o null
+ let f;if(date){const d=new Date(date);f=((d.getFullYear()-Y0)+(d.getMonth()/12))/(Y1-Y0)}else f=Math.min(.92,.62+i/steps.length*.3);
+ bar.querySelector('.h').style.left=f*100+'%';bar.querySelector('.fill').style.width=f*100+'%'}
+const MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+async function run(){
+ const my=++token;hero.classList.add('out');show.style.display='block';$('#end').style.display='none';bar.style.opacity=1;stage.innerHTML='';
+ await new Promise(r=>setTimeout(r,700));let anim=0;
+ for(let i=0;i<steps.length;i++){if(my!=token)return;const s=steps[i];$('#prog').style.width=(i/steps.length*100)+'%';
+  const old=stage.firstChild;let el=document.createElement('div');
+  if(s.k=='msg'){bar.style.opacity=s.dog?0:1;el.className='slide';el.innerHTML=`<div class="card ${s.dog?'dog':''}"><p>${s.x.split(' ').map((w,j)=>`<span style="animation-delay:${j*.28}s">${w}&nbsp;</span>`).join('')}</p></div>`;
+   hearts(8,s.dog?'🐾':null);var dur=3000+s.x.split(' ').length*250}
+  else{bar.style.opacity=s.dog?0:1;dur=s.fast?1150:1650;el.className='slide';el.style.setProperty('--d',dur+'ms');
+   const lbl='';
+   el.innerHTML=`<div class="bg" style="background-image:url(${s.p.s})"></div><div class="fg"><img class="a${anim++%6}" style="--d:${dur}ms" src="${s.p.s}"></div>${lbl?`<div class="dl">${lbl}</div>`:''}`;
+   setMarker(s.p.d,i)}
+  stage.appendChild(el);
+  if(old){old.classList.add('out');setTimeout(()=>old.remove(),380)}
+  await wait(dur);
+ }
+ if(my!=token)return;$('#prog').style.width='100%';stage.innerHTML='';bar.style.opacity=0;$('#end').style.display='grid';hearts(40);
+}
+$('#go').onclick=run;$('#re').onclick=run;
+$('#pp').onclick=()=>{paused=!paused;$('#pp').textContent=paused?'▶':'❚❚';};
+$('#stage').addEventListener('click',()=>$('#nx').click());
+$('#nx').onclick=()=>{skipF=true;if(wake)wake()};
+document.addEventListener('keydown',e=>{if(e.code=='Space'){e.preventDefault();$('#pp').click()}if(e.code=='ArrowRight')$('#nx').click()});
+</script></body></html>
